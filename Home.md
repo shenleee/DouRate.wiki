@@ -6,13 +6,17 @@ DouRate 是一个本机 Chrome 插件：在浏览 Netflix、Prime Video 与 Disn
 
 ## Start here / 从这里开始
 
-1. Download the current package from [Releases](https://github.com/shenleee/DouRate/releases/latest).
-2. Follow the short [installation guide](https://github.com/shenleee/DouRate/blob/main/INSTALLATION.txt).
-3. For IMDb, manually download local data from the extension popup before expecting IMDb scores.
+1. Install DouRate from the [Chrome Web Store](https://chromewebstore.google.com/detail/bdjlmdohbjllclekdldokapgdaacelnn?utm_source=github&utm_medium=wiki&utm_campaign=launch). It updates automatically.
+2. Sign in to your own Douban account in this browser for more stable Douban results.
+3. For IMDb, download local data once from the welcome page or the extension popup before expecting IMDb scores.
 
-1. 从 [Releases](https://github.com/shenleee/DouRate/releases/latest) 下载当前安装包。
-2. 按照简短的[安装说明](https://github.com/shenleee/DouRate/blob/main/INSTALLATION.txt)安装。
-3. 如需 IMDb，请先在插件弹窗中手动下载本地数据。
+1. 从 [Chrome 应用商店](https://chromewebstore.google.com/detail/bdjlmdohbjllclekdldokapgdaacelnn?utm_source=github&utm_medium=wiki&utm_campaign=launch) 安装 DouRate，之后会自动更新。
+2. 在当前浏览器登录自己的豆瓣账号，豆瓣查询更稳定。
+3. 如需 IMDb，请先在欢迎页或插件弹窗中下载一次本地数据。
+
+If you installed an earlier ZIP from Releases, remove it at `chrome://extensions` and install from the store. The ZIP packages are older versions and are no longer updated.
+
+之前从 Releases 下载 ZIP 手动安装过的话，请在 `chrome://extensions` 移除旧版，再从商店安装。ZIP 安装包都是旧版本，不再更新。
 
 ## What it does / 它能做什么
 

@@ -26,9 +26,9 @@ No. IMDb ratings are read from the local index after a user-initiated dataset do
 
 ## How do I keep my data when updating? / 更新时如何保留数据？
 
-Keep the extension installed, replace files in the same loaded folder, and click **Update** at `chrome://extensions`. Removing/uninstalling the extension clears its local data.
+The Chrome Web Store version updates automatically and keeps its local data. Removing/uninstalling the extension clears that data. An earlier ZIP installed manually does not update: remove it at `chrome://extensions`, install from the [Chrome Web Store](https://chromewebstore.google.com/detail/bdjlmdohbjllclekdldokapgdaacelnn?utm_source=github&utm_medium=wiki&utm_campaign=launch), then download the IMDb data again from the popup.
 
-保留已安装扩展，在同一已加载文件夹替换文件后，于 `chrome://extensions` 点击“更新”。移除／卸载扩展会清除本机数据。
+商店版会自动更新，并保留本机数据；移除／卸载扩展会清除这些数据。之前用 ZIP 手动安装的版本不会自动更新：请在 `chrome://extensions` 移除它，再从 [Chrome 应用商店](https://chromewebstore.google.com/detail/bdjlmdohbjllclekdldokapgdaacelnn?utm_source=github&utm_medium=wiki&utm_campaign=launch) 安装，然后在弹窗里重新下载一次 IMDb 数据。
 
 ## Can I publish or commercialise it? / 可以公开发布或商业化吗？
 

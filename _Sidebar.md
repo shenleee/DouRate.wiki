@@ -9,6 +9,4 @@
 
 ---
 
-- [Install / 安装](https://github.com/shenleee/DouRate/blob/main/INSTALLATION.txt)
-- [Changelog / 版本记录](https://github.com/shenleee/DouRate/blob/main/CHANGELOG.md)
-- [Releases / 下载](https://github.com/shenleee/DouRate/releases/latest)
+- [Install from the Chrome Web Store / 从 Chrome 应用商店安装](https://chromewebstore.google.com/detail/bdjlmdohbjllclekdldokapgdaacelnn?utm_source=github&utm_medium=wiki&utm_campaign=launch)
